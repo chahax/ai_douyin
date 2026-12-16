@@ -1,0 +1,8 @@
+# Optional offline visual review. Use Python 3.11+ and a compatible CUDA torch build.
+numpy>=1.26
+Pillow>=10.1
+opencv-python>=4.9
+onnxruntime>=1.18
+transformers==5.8.1
+accelerate>=1.0
+bitsandbytes==0.49.2
